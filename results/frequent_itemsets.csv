@@ -1,0 +1,14 @@
+itemset,itemset_size,support
+Notebook,1,0.35
+Pen,1,0.3
+Markers,1,0.25
+Highlighter,1,0.2
+Eraser,1,0.2
+Sticky Notes,1,0.2
+Pencil,1,0.2
+Colored Paper,1,0.2
+Ruler,1,0.2
+Glue Stick,1,0.2
+Binder,1,0.15
+Scissors,1,0.15
+Notebook;Pen,2,0.15

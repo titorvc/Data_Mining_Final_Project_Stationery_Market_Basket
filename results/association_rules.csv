@@ -1,0 +1,3 @@
+antecedent,consequent,support,confidence,lift,antecedent_size,consequent_size
+Notebook,Pen,0.15,0.4285714285714286,1.4285714285714288,1,1
+Pen,Notebook,0.15,0.5,1.4285714285714286,1,1

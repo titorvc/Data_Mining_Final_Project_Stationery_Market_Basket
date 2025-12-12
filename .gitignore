@@ -1,0 +1,5 @@
+venv/
+airflow_home/
+__pycache__/
+*.pyc
+*.mp4
